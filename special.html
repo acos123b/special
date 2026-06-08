@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Oishi 💖</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family: 'Trebuchet MS', sans-serif;
+background:linear-gradient(135deg,#ffdce8,#fff7fb,#ffeef5);
+overflow-x:hidden;
+scroll-behavior:smooth;
+}
+.page{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:30px;
+}
+.card{
+max-width:850px;
+background:rgba(255,255,255,.78);
+backdrop-filter:blur(12px);
+padding:35px;
+border-radius:28px;
+box-shadow:0 10px 35px rgba(0,0,0,.12);
+text-align:center;
+animation:fadeUp 1s ease;
+}
+h1,h2{color:#ff4d8d;margin-bottom:15px}
+p{font-size:1.1rem;line-height:1.8;color:#444}
+.hero{
+font-size:3rem;
+margin-bottom:10px;
+}
+.gallery{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+.photo{
+width:260px;
+height:340px;
+border-radius:22px;
+background:linear-gradient(135deg,#ffd4e5,#ffeef7);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:1rem;
+color:#666;
+padding:15px;
+}
+.btn{
+display:inline-block;
+padding:12px 22px;
+background:#ff6aa2;
+color:white;
+border-radius:999px;
+margin-top:18px;
+text-decoration:none;
+}
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+.heart{
+position:fixed;
+bottom:-50px;
+font-size:24px;
+animation:float linear infinite;
+opacity:.7;
+pointer-events:none;
+}
+@keyframes float{
+to{transform:translateY(-120vh) rotate(360deg)}
+}
+</style>
+</head>
+<body>
+
+<div class="page"><div class="card">
+<div class="hero">🌸💖🌸</div>
+<h1>Happy Best Friends Day, Oishi</h1>
+<p>From Soumo, for the person who makes ordinary days feel special. ✨</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>📖 Our Story</h2>
+<p>Back in Class 8, neither of us knew that one friendship would become such an important part of life. Since then, we've shared memories, laughs, secrets and countless moments worth keeping forever.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>😂 The Gossip Department</h2>
+<p>If there were awards for gossiping, we would definitely be finalists. Some of my happiest conversations are the random ones we've had together.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>🤝 Trust</h2>
+<p>Among all the people I know, you're the one I trust the most. Thank you for always being someone I can count on. I hope this trust never fades.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>✨ Things I Admire About You</h2>
+<p>Your kindness, your smile, your patience, your support, and the way you make people feel comfortable around you. Those little things matter more than you know.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>🎀 Favourite Memory</h2>
+<p>The Rakhi memory will always stay special to me. It reminds me that our bond is unique, precious and difficult to describe with just one word.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>📸 Memory Gallery</h2>
+<div class="gallery">
+<div class="photo">Place your selfie together here 💖</div>
+<div class="photo">Place Oishi's photo here 🌸</div>
+</div>
+<p style="margin-top:15px;">These spaces are reserved for some of my favourite memories.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>🥹 Thank You</h2>
+<p>Thank you for every laugh, every conversation, every time you listened, and every memory you've helped create.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>💌 A Little Letter</h2>
+<p>You came into my life as a friend, but over time became one of the most important people in it. No matter where life takes us, the memories we've created will always mean a lot to me.</p>
+</div></div>
+
+<div class="page"><div class="card">
+<h2>🌷 One Last Thing...</h2>
+<p>
+You'll always be special to me. 💖<br><br>
+Not because of one big moment, but because of a thousand small ones that made our friendship what it is today.
+<br><br>
+Happy Best Friends Day, Oishi. ✨
+</p>
+<a class="btn">— Soumo 💙</a>
+</div></div>
+
+<script>
+for(let i=0;i<40;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML=['💖','🌸','✨','💕'][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+'vw';
+h.style.animationDuration=(6+Math.random()*8)+'s';
+h.style.animationDelay=(Math.random()*5)+'s';
+document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
